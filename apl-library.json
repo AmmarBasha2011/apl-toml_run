@@ -1,0 +1,20 @@
+{
+  "name": "toml_run",
+  "package": "toml-run",
+  "version": "1.0.0",
+  "title": "مكتبة toml_run — مكتبة tomlrun للغة APL للغة APL",
+  "description": "مكتبة tomlrun للغة APL. كلمات عربية للغة APL تلف حزمة tomlrun.",
+  "entry": "toml_run_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "toml-run"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "toml_run"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-toml_run"
+}
